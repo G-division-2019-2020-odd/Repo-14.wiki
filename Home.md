@@ -1,5 +1,5 @@
 
-# Welcome to Team 14!
+# Welcome to Team 14 Wiki!
 ## Project: Wax Carving Machine
 Team Members:
 
