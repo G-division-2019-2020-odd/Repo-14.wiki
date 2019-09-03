@@ -1,10 +1,13 @@
-![logo](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/download.png)
 
-# Welcome to the Repo-14 wiki!
+# Welcome to Team 14!
+## Project: Wax Carving Machine
+Team Members:
 
-![college](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/BVB_College_Of_Engineering_Hubli.jpg/498px-BVB_College_Of_Engineering_Hubli.jpg)
+| __Name__ | __USN__ | __Roll No.__ | __Mobile No.__ |
+|-----------------|------------|---|----------|
+|Akarsh Hirennavar|01FE19BAR033|739|9820285427|
+|Basavaraj Teli|01FE19BME200|714|9353769696|
+|Neeraj Hallikeri|01FE19BAR029|735|9481470575|
+|Mohan Hugar|01FE19BME212|726|9482091086|
 
-## Pertinent Information
-1. Phase 1
-1. Phase 2
-1. Phase 3
+
