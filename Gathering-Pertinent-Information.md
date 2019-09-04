@@ -34,3 +34,7 @@ DIY Programmed Motor
 Using a motor, some gears and a frame made out of any feasible material like wood and an arduino board, a machine is constructed which carves wax vertically and slowly. This is comparatively less advanced than the CNC Machine but is significantly cheaper and not meant only for industrial purpose. 
 
 ### 3. Some of the DIY Projects
+
+123Waxring Project by Deskproto
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/123waxring-shot.jpg)
