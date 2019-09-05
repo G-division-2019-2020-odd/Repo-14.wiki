@@ -11,3 +11,6 @@
 |9|How do you want to operate the machine?|Through a mobile app|F|
 |10|What kind of indications do you want?|Notification indicator for completion|F|
 
+O- Objective
+F- Function
+C- Constraint
