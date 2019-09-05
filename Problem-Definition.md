@@ -15,8 +15,9 @@ O- Objective
 
 F- Function
 
+C- Constraint
+
 
 ## Prioritizing the Identified Design Objectives
 
-
-C- Constraint
+|Objective
