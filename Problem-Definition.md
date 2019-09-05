@@ -20,16 +20,16 @@ F- Function
 C- Constraint
 
 
-## Prioritizing the Identified Design Objectives
+### Prioritizing the Identified Design Objectives
 
-|Objective|High Quality Carving|Ease of Use|Affordable|Compatible|Durable|Attractive|Score|
+|_Objective_|High Quality Carving|Ease of Use|Affordable|Compatible|Durable|Attractive|Score|
 |--------------------|---|---|---|---|---|---|-|
-|High Quality Carving|***|1|1|1|1|1|5|
-|Ease of use|0|***|1|1|1|1|4|
-|Affordable|0|0|***|0|1|1|2|
-|Compatible|0|0|0|***|0|0|0|
-|Durable|0|0|0|0|***|1|1|
-|Attractive|0|0|0|1|0|***|1|
+|**High Quality Carving**|***|1|1|1|1|1|5|
+|**Ease of use**|0|***|1|1|1|1|4|
+|**Affordable**|0|0|***|0|1|1|2|
+|**Compatible**|0|0|0|***|0|0|0|
+|**Durable**|0|0|0|0|***|1|1|
+|**Attractive**|0|0|0|1|0|***|1|
 
 ### Ranking the Objectives according to the Scores:-
 
@@ -42,4 +42,26 @@ C- Constraint
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 
+_**Problem Definition Version 1.1**_
+
 ### **Objectives:-**
+Design an attractive and user friendly machine which can carve a cylindrical shaped candle from a wax piece. Make use of light weight and feasible materials in order to keep the machine simple and portable.
+
+### 1.2 Identifying Constraints
+* Cost should not exceed Rs 3000
+* Size should be under 1.5 x 1.5 x 1.5 ft
+
+_**Problem Definition Version 1.2**_
+
+For an upcoming event, design a good looking and user friendly machine which can carve a cylindrical candle from a wax piece making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
+
+### Establish Functions
+
+* Carve cylindrical candle
+* Is fully automatic
+* Controlled through a mobile application
+* Process completion indicator
+
+**_Problem Definition Version 1.3_**
+
+Design a good looking and user friendly machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve a cylindrical shaped candle from a piece of wax. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion
