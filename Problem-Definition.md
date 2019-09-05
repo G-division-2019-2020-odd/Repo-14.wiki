@@ -12,5 +12,7 @@
 |10|What kind of indications do you want?|Notification indicator for completion|F|
 
 O- Objective
+
 F- Function
+
 C- Constraint
