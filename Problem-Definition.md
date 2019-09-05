@@ -28,3 +28,12 @@ C- Constraint
 |Compatible|0|0|0|***|0|0|0|
 |Durable|0|0|0|0|***|1|1|
 |Attractive|0|0|0|1|0|***|1|
+
+Ranking the Objectives according to the Scores:-
+
+1. High Quality Carving
+1. Ease of use
+1. Affordable
+1. Durable
+1. Attractive
+1. Compatible
