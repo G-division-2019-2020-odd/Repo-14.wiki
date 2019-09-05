@@ -20,4 +20,11 @@ C- Constraint
 
 ## Prioritizing the Identified Design Objectives
 
-|Objective
+|Objective|High Quality Carving|Ease of Use|Affordable|Compatible|Durable|Attractive|Score|
+|--------------------|---|---|---|---|---|---|-|
+|High Quality Carving|***|1|1|1|1|1|5|
+|Ease of use|0|***|1|1|1|1|4|
+|Affordable|0|0|***|0|1|1|2|
+|Compatible|0|0|0|***|1|1|2|
+|Durable|0|0|0|0|***|1|1|
+|Attractive|0|0|0|0|0|***|0|
