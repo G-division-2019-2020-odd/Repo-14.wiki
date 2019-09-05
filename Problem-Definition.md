@@ -25,6 +25,6 @@ C- Constraint
 |High Quality Carving|***|1|1|1|1|1|5|
 |Ease of use|0|***|1|1|1|1|4|
 |Affordable|0|0|***|0|1|1|2|
-|Compatible|0|0|0|***|1|1|2|
+|Compatible|0|0|0|***|0|0|0|
 |Durable|0|0|0|0|***|1|1|
-|Attractive|0|0|0|0|0|***|0|
+|Attractive|0|0|0|1|0|***|1|
