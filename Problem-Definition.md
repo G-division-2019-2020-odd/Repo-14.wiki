@@ -13,11 +13,11 @@
 |9|How do you want to operate the machine?|Through a mobile app|F|
 |10|What kind of indications do you want?|Notification indicator for completion|F|
 
-O- Objective
+**O- Objective**
 
-F- Function
+**F- Function**
 
-C- Constraint
+**C- Constraint**
 
 
 ### Prioritizing the Identified Design Objectives
@@ -64,4 +64,4 @@ For an upcoming event, design a good looking and user friendly machine which can
 
 **_Problem Definition Version 1.3_**
 
-Design a good looking and user friendly machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve a cylindrical shaped candle from a piece of wax. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion
+A good looking and user friendly machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve a cylindrical shaped candle from a piece of wax. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion
