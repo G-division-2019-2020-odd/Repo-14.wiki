@@ -1,3 +1,5 @@
+### 1.1: Initial Survey with the client.
+
 |Sr. No|Question|Requirement|OFC|
 |--|--------------------------------------------------------------------------------------------|------------------------------------------------------------------|-|
 |1|What task do you want the machine to perform?|Carve a cylindrical candle from wax|F|
@@ -29,7 +31,7 @@ C- Constraint
 |Durable|0|0|0|0|***|1|1|
 |Attractive|0|0|0|1|0|***|1|
 
-Ranking the Objectives according to the Scores:-
+### Ranking the Objectives according to the Scores:-
 
 1. High Quality Carving
 1. Ease of use
@@ -37,3 +39,7 @@ Ranking the Objectives according to the Scores:-
 1. Durable
 1. Attractive
 1. Compatible
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+### **Objectives:-**
