@@ -13,11 +13,11 @@
 |9|How do you want to operate the machine?|Through a mobile app|F|
 |10|What kind of indications do you want?|Notification indicator for completion|F|
 |11|What type of material is going to be used|Wax|C|
-|12|What should be the dimensions of wax block to be carved?|6x2x2 cm|C|
-|13|Dimensions of candle?|6 cm tall 1cm radius|C|
+|12|What are the dimensions of wax block to be carved?|6x2x2 cm|C|
+|13|what should be the dimensions of candle?|6 cm tall 1cm radius|C|
 |14|Any safety measures to be taken?|the machine should not start until lid covers are closed|O|
 |15|Should it have a separate space to collect waste wax ?|yes |F|
-|16|Design of the machine ?|As compact as possible .|O|
+|16|How should the machine be arranged ?|As compact as possible .|O|
 |17|Indication for errors during construction are necessary?|yes|F|
 
 
