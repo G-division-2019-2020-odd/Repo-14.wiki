@@ -30,13 +30,13 @@
 
 ### Prioritizing the Identified Design Objectives
 
-|_Objective_|High Quality Carving|Ease of Use|Affordable|Compatible|Durable|Attractive|Score|
+|_Objective_|High Quality Carving|Ease of Use|Affordable|Safety|Compactness|Attractive|Score|
 |--------------------|---|---|---|---|---|---|-|
 |**High Quality Carving**|***|1|1|1|1|1|5|
 |**Ease of use**|0|***|1|1|1|1|4|
 |**Affordable**|0|0|***|0|1|1|2|
-|**Compatible**|0|0|0|***|0|0|0|
-|**Durable**|0|0|0|0|***|1|1|
+|**Safety**|0|0|0|***|0|0|0|
+|**Compactness**|0|0|0|0|***|1|1|
 |**Attractive**|0|0|0|1|0|***|1|
 
 ### Ranking the Objectives according to the Scores:-
