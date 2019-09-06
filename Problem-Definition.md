@@ -37,7 +37,7 @@
 |**Affordable**|0|0|***|0|1|1|2|
 |**Safety**|0|1|1|***|1|1|4|
 |**Compactness**|0|0|0|0|***|1|1|
-|**Attractive**|0|0|0|1|0|***|1|
+|**Attractive**|0|0|0|0|0|***|0|
 
 ### Ranking the Objectives according to the Scores:-
 
@@ -45,8 +45,8 @@
 1. Safety
 1. Ease of Use
 1. Affordable
-1. Attractive
 1. Compactness
+1. Attractive
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 
