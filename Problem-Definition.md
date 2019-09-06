@@ -2,16 +2,24 @@
 
 |Sr. No|Question|Requirement|OFC|
 |--|--------------------------------------------------------------------------------------------|------------------------------------------------------------------|-|
-|1|What task do you want the machine to perform?|Carve a cylindrical candle from wax|F|
-|2|What other features should it include|It should be user friendly|O|
-|3|Why are you looking for a machine for this task?|It will be fast and easy|O|
+|1|What task do you want the machine to perform?|Carve a candle from wax block|F|
+|2|Should machine working be complex|No, It should be user friendly|O|
+|3|What should be the shape of the candle?|Cylindrical shaped|C|
 |4|What is your budget for the machine|Less than Rs 3000|C|
 |5|What should be the size of the machine|1.5 x 1.5 x 1.5 ft|C|
-|6|Should the machine be fully automatic or semi automatic|Fully Automatic|F|
+|6|Should the machine be fully automatic or semi automatic|Fully Automatic|O|
 |7|Do you want the machine to be portable?|Yes it must be portable|O|
 |8|How should the machine look?|It should be attractive|O|
 |9|How do you want to operate the machine?|Through a mobile app|F|
 |10|What kind of indications do you want?|Notification indicator for completion|F|
+|11|What type of material is going to be used|Wax|C|
+|12|What should be the dimensions of wax block to be carved?|6x2x2 cm|C|
+|13|Dimensions of candle?|6 cm tall 1cm radius|C|
+|14|Any safety measures to be taken?|the machine should not start until lid covers are closed|O|
+|15|Should it have a separate space to collect waste wax ?|yes |F|
+|16|Design of the machine ?|As compact as possible .|O|
+|17|Indication for errors during construction are necessary?|yes|F|
+
 
 **O- Objective**
 
