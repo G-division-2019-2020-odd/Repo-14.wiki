@@ -23,3 +23,10 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 ![GlassBox](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Glass%20Box.PNG)
 
 ## Morphological Chart
+
+||Mean 1|Mean 2|Mean 3|Mean 4|
+|-------------------------------------|---------------------------|--------------------------|-----------------------------|--------------------|
+|User Input (Starting of machine)|Bluetooth App|WiFi App|Manual Buttons|IR Remote|
+|Indication|Mobile Notification|LED Blinks|Buzzer|Through Laptop|
+|Collection of Waste|In a bin underneath|Directly removed out of the machine|||
+|Carving process|High Speed motor|Sharp Edge Compression|Mini CNC like laser||
