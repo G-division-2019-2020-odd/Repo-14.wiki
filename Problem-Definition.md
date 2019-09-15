@@ -16,7 +16,6 @@
 |12|What are the dimensions of wax candle to be carved?|12cm Tall|C|
 |13|Any safety measures to be taken?|the machine should not start until lid covers are closed|O|
 |14|Should it have a separate space to collect waste wax ?|Yes |F|
-|15|Indication for errors during construction are necessary?|Yes|F|
 
 
 **O- Objective**
@@ -47,26 +46,25 @@ Based on the information gathered through interaction with client, initial surve
 _**Problem Definition Version 1.1**_
 
 ### **Objectives:-**
-Design an attractive, user friendly and safe machine which can carve a candle from a wax piece. Make use of light weight and feasible materials in order to keep the machine simple and portable.
+Design an attractive, user friendly and safe machine which can carve the letter D on a candle. Make use of light weight and feasible materials in order to keep the machine simple and portable.
 
 ### 1.2 Identifying Constraints
 * Cost should not exceed Rs 3000
 * Size should be under 1.5 x 1.5 x 1.5 ft
-* Carve a cylindrical 6cm tall and 1cm radius candle from a 6x2x2cm wax block
+* Carve the letter D on a 12cm tall candle.
 
 
 _**Problem Definition Version 1.2**_
 
-For an upcoming event, design a good looking, user friendly and safe machine which can carve a cylindrical candle which is 6cm tall and has 1cm radius from a wax piece of dimensions 6x2x2 cm making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
+For an upcoming event, design a good looking, user friendly and safe machine which can carve the letter D on a candle which is 12cm tall making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
 
 ### Establish Functions
 
 * Is fully automatic
 * Controlled through a mobile application
 * Process completion indicator
-* Error Indication while carving
 * Waste wax collector
 
 **_Problem Definition Version 1.3_**
 
-A good looking, user friendly and safe machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve a cylindrical shaped candle which is 6cm tall and has radius 1cm from a piece of wax. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion or if there is an error while carving. The waste wax must be collected in a separate space in the machine.
+A good looking, user friendly and safe machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve the letter D on a candle which is 12cm tall. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion. The waste wax must be collected in a separate bin in the machine.
