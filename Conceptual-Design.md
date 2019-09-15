@@ -1,0 +1,3 @@
+## Final Problem Definition
+
+A good looking, user friendly and safe machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve the letter D on a candle which is 12cm tall. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion. The waste wax must be collected in a separate bin in the machine.
