@@ -5,3 +5,10 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 ### Black Box
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Black%20Box.PNG)
+
+|Sr. No.|Function|
+|-|----------------------------|
+|1|Carve D|
+|2|Operation through Mobile App|
+|3|Indication|
+|4|Waste Wax collector|
