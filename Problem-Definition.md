@@ -2,7 +2,7 @@
 
 |Sr. No|Question|Requirement|OFC|
 |--|--------------------------------------------------------------------------------------------|------------------------------------------------------------------|-|
-|1|What task do you want the machine to perform?|Carve a candle from wax block|F|
+|1|What task do you want the machine to perform?|Carve a letter D on a candle|F|
 |2|Should machine working be complex|No, It should be user friendly|O|
 |3|What should be the shape of the candle?|Cylindrical shaped|C|
 |4|What is your budget for the machine|Less than Rs 3000|C|
@@ -12,13 +12,11 @@
 |8|How should the machine look?|It should be attractive|O|
 |9|How do you want to operate the machine?|Through a mobile app|F|
 |10|What kind of indications do you want?|Notification indicator for completion|F|
-|11|What type of material is going to be used|Wax|C|
-|12|What are the dimensions of wax block to be carved?|6x2x2 cm|C|
-|13|what should be the dimensions of candle?|6 cm tall 1cm radius|C|
-|14|Any safety measures to be taken?|the machine should not start until lid covers are closed|O|
-|15|Should it have a separate space to collect waste wax ?|yes |F|
-|16|How should the machine be arranged ?|As compact as possible .|O|
-|17|Indication for errors during construction are necessary?|yes|F|
+|11|What type of material is going to be used|Wax Candle|C|
+|12|What are the dimensions of wax candle to be carved?|12cm Tall|C|
+|13|Any safety measures to be taken?|the machine should not start until lid covers are closed|O|
+|14|Should it have a separate space to collect waste wax ?|Yes |F|
+|15|Indication for errors during construction are necessary?|Yes|F|
 
 
 **O- Objective**
@@ -30,14 +28,12 @@
 
 ### Prioritizing the Identified Design Objectives
 
-|_Objective_|High Quality Carving|Ease of Use|Affordable|Safety|Compactness|Attractive|Score|
-|--------------------|---|---|---|---|---|---|-|
-|**High Quality Carving**|***|1|1|1|1|1|5|
-|**Ease of use**|0|***|1|0|1|1|3|
-|**Affordable**|0|0|***|0|1|1|2|
-|**Safety**|0|1|1|***|1|1|4|
-|**Compactness**|0|0|0|0|***|1|1|
-|**Attractive**|0|0|0|0|0|***|0|
+|_Objective_|User Friendly|Affordable|Safety|Attractive|Score|
+|--------------------|---|---|---|---|-|
+|**User Friendly**|***|1|0|1|2|
+|**Affordable**|0|***|0|1|1|
+|**Safety**|1|1|***|1|3|
+|**Attractive**|0|0|0|***|0|
 
 ### Ranking the Objectives according to the Scores:-
 
