@@ -37,11 +37,9 @@
 
 ### Ranking the Objectives according to the Scores:-
 
-1. High Quality Carving
 1. Safety
-1. Ease of Use
+1. User Friendly
 1. Affordable
-1. Compactness
 1. Attractive
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
