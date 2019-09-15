@@ -2,13 +2,24 @@
 
 A good looking, user friendly and safe machine must be designed for an upcoming event for the entertainment of the audience. It should be able to carve the letter D on a candle which is 12cm tall. Make use of light weight, affordable and feasible materials so that the cost of the machine does not exceed Rs 3000 and the size also is under 1.5 x 1.5 x 1.5 ft dimensions. It should be fully automatic and controlled by a mobile application and it must indicate after process completion. The waste wax must be collected in a separate bin in the machine.
 
-### Black Box
+## Black Box
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Black%20Box.PNG)
 
 |Sr. No.|Function|
 |-|----------------------------|
 |1|Carve D|
-|2|Operation through Mobile App|
+|2|Machine Start through Mobile App|
 |3|Indication|
-|4|Waste Wax collector|
+|4|Detection & Holding of candle|
+|5|Waste wax collector|
+
+## Functional Tree
+
+![FunctionalTree](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Functional%20Tree.PNG)
+
+## Glass Box Representation of the model based on User Interactions
+
+![GlassBox](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Glass%20Box.PNG)
+
+## Morphological Chart
