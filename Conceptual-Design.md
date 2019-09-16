@@ -20,13 +20,13 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 
 ## Functional Tree
 
-![FunctionalTree](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Functional%20Tree.PNG)
+
 
 
 
 ## Glass Box Representation of the model based on User Interactions
 
-![GlassBox](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Glass%20Box.PNG)
+
 
 
 
