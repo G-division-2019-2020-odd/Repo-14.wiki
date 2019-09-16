@@ -39,7 +39,7 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 |Indication|Mobile Notification|LED Blinks|Buzzer|Through Laptop|
 |Collection of Waste|In a bin underneath|Directly removed out of the machine|removed by slider|removed by suction|
 |Detection of candle|IR sensor||||
-|Holding of candle|||||
+|Holding of candle|clamps|screw|holdings|crocodile clips|
 |collection of carved candle|manually|slider|||
 |Holding of motor|using rods|using clamps|||
 |Carving|through blade|Sharp drill bit on motor|Mini CNC like laser|use of knife|
