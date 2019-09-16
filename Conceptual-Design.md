@@ -37,8 +37,8 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 |-------------------------------------|---------------------------|--------------------------|-----------------------------|--------------------|
 |User Input (Starting of machine)|Bluetooth App|WiFi App|Manual Buttons|IR Remote|
 |Indication|Mobile Notification|LED Blinks|Buzzer|Through Laptop|
-|Collection of Waste|In a bin underneath|Directly removed out of the machine|||
-|Carving process|High Speed motor|Sharp Edge Compression|Mini CNC like laser||
+|Collection of Waste|In a bin underneath|Directly removed out of the machine|removed by slider|removed by suction|
+|Carving process|High Speed motor|Sharp Edge Compression|Mini CNC like laser|help of knife|
 
 
 ## Conceptual Designs:
