@@ -13,8 +13,9 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 |1|Carve D|
 |2|Machine Start through Mobile App|
 |3|Indication|
-|4|Detection & Holding of candle|
-|5|Waste wax collector|
+|4|Detection|
+|5|Holding
+|6|Waste wax collector|
 
 
 
