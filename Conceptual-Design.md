@@ -20,7 +20,7 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 
 ## Functional Tree
 
-
+![Func Tree](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Functional%20Tree%20final.PNG)
 
 
 
