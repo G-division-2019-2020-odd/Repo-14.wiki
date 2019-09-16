@@ -37,7 +37,7 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 |-------------------------------------|---------------------------|--------------------------|-----------------------------|--------------------|
 |user input(Starting of machine)|Bluetooth App|WiFi App|Manual Buttons|IR Remote|
 |Indication|Mobile Notification|LED Blinks|Buzzer|Through Laptop|
-|Collection of Waste|In a bin underneath|Directly removed out of the machine|removed by slider|removed by suction|
+|Collection of Waste|In a bin underneath|manually removed out of the machine|removed by slider|removed by suction|
 |Detection of candle|IR sensor|pressure sensor|||
 |Holding of candle|circuler clamps|screw|L-Clamp|crocodile clips|
 |collection of carved candle|manually|slider|||
