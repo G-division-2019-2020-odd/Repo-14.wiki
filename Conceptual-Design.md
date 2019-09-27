@@ -47,3 +47,19 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 
 
 ## Conceptual Designs:
+
+## Design 1
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Design%201.PNG)
+
+## Design 2
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Design%202.PNG)
+
+## Design 3
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Design%203.PNG)
+
+## Design 4
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Design%204.PNG)
