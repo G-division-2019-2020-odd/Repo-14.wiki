@@ -70,8 +70,8 @@
 
 |Interactions|Placing|Storage|Carving|
 |--------------------|---------------|----------------------|--------------------|
-|Energy Interaction||||
-|Data Interaction||||
+|Energy Interaction|no|no|no|
+|Data Interaction|no|no||
 |Material Interaction||||
 |Spatial Interaction||||
 
