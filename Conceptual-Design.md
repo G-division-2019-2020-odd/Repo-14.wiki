@@ -25,11 +25,9 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 
 
 
-## Glass Box Representation of the model based on User Interactions
+## Glass Box 
 
-
-
-
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Glass%20Box%20Final.PNG)
 
 
 ## Morphological Chart
