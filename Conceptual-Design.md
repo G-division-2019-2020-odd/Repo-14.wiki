@@ -52,7 +52,7 @@ A good looking, user friendly and safe machine must be designed for an upcoming 
 
 ## Design 2
 
-![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Selected%20Design%20(2).jpg)
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Design%202%20final.jpg)
 
 ## Design 3
 
