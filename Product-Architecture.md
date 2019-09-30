@@ -71,6 +71,8 @@
 |Material Interaction|no|no|no|
 |Spatial Interaction|no|no|no|
 
+* Data is shared only with detection unit
+
 ### PLACING UNIT
 
 |Interactions|Indication|Storage|Carving|
@@ -79,6 +81,10 @@
 |Data Interaction|yes|yes|yes|
 |Material Interaction|no|no|no|
 |Spatial Interaction|no|no|no|
+
+* Data is shared with Indication unit
+* Data is shared with Storage unit
+* Data is also exchanged with the carving unit
 
 ### STORAGE UNIT
 
@@ -89,6 +95,9 @@
 |Material Interaction|no|no|yes|
 |Spatial Interaction|no|no|yes|
 
+* Data is shared with placing unit only
+* Spatial interaction with the carving unit
+
 ### CARVING UNIT
 
 |Interactions|Indication|Placing|Storage|
@@ -97,3 +106,8 @@
 |Data Interaction|no|yes|no|
 |Material Interaction|no|yes|yes|
 |Spatial Interaction|no|no|yes|
+
+* Power is first supplied to Carving unit and through the carving unit to all other subsytems
+* Data is shared with Placing unit
+* Material adjusted by placing unit is held in storage unit for carving
+* Storage unit and Carving unit have spatial interaction
