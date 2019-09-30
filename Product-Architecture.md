@@ -49,6 +49,8 @@
 
 ## 4. Selected Design is 2.
 
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Design%202.PNG)
+
 ## 5. Clustering of Sub-functions and functions to sub-systems in functional tree.
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Clustering%20of%20subsystems.PNG)
