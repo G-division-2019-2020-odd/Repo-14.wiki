@@ -30,10 +30,6 @@
 
 |Design No.|Objective|Score Given|Justification|
 |-|------------|--|------------------------------------------------------------------------------------|
-|1|Safety|||
-||User Friendly|||
-||Affordable|||
-||Attractive|||
 |2|Safety|+|Motor is placed in between, less chances of hand reaching the motor|
 ||User Friendly|++|Simple loading and unloading of carved candle and waste wax|
 ||Affordable|+|Use of standard parts like gears and plastic tray|
