@@ -1,9 +1,9 @@
 ## Identified and prioritised objectives
 
-Safety
-User Friendly
-Affordable
-Attractive
+1. Safety
+1. User Friendly
+1. Affordable
+1. Attractive
 
 ## 1. Assigning weights to the objectives
 
@@ -18,13 +18,13 @@ Attractive
 
 |Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-------------|--|--|--|--|--|
-|Safety|10|Datum||||
-|User Friendly|8|Datum||||
-|Affordable|7|Datum||||
-|Attractive|5|Datum||||
-|+Score||||||
-|-Score||||||
-|TOTAL||0||||
+|Safety|10|Datum|+|-|--|
+|User Friendly|8|Datum|++|+|+|
+|Affordable|7|Datum|+|-|-|
+|Attractive|5|Datum|-|+|+|
+|+Score|||34|13|13|
+|-Score|||5|17|27|
+|TOTAL||0|29|-4|-14|
 
 ## 3. Justifications
 
