@@ -34,18 +34,18 @@
 ||User Friendly|||
 ||Affordable|||
 ||Attractive|||
-|2|Safety|||
-||User Friendly|||
-||Affordable|||
-||Attractive|||
-|3|Safety|||
-||User Friendly|||
-||Affordable|||
-||Attractive|||
-|4|Safety|||
-||User Friendly|||
-||Affordable|||
-||Attractive|||
+|2|Safety|+|Motor is placed in between, less chances of hand reaching the motor|
+||User Friendly|++|Simple loading and unloading of carved candle and waste wax|
+||Affordable|+|Use of standard parts like gears and plastic tray|
+||Attractive|-|Exposed gears and use of plastic material, less attractive|
+|3|Safety|-|Motor is exposed|
+||User Friendly|+|Less manual work needed|
+||Affordable|-|Use of metal sliders and rotating surface|
+||Attractive|+|Machine looks neat because of sliders|
+|4|Safety|--|Motor blade is exposed and easily reachable to hand|
+||User Friendly|+|Easy loading and unloading of carved candle|
+||Affordable|-|Use of sliders and metal parts|
+||Attractive|+|Simple and compact|
 
 ## 4. Selected Design is 2.
 
