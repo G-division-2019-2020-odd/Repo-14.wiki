@@ -51,7 +51,7 @@
 
 ## 5. Clustering of Sub-functions and functions to sub-systems in functional tree.
 
-
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Clustering%20of%20subsystems.PNG)
 
 ## 6. Identified list of subsystems
 
@@ -64,4 +64,38 @@
 
 ## 7. System interaction details
 
-||||
+INDICATION UNIT
+
+|Interactions|Placing|Storage|Carving|
+|--------------------|---------------|----------------------|--------------------|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
+
+PLACING UNIT
+
+|Interactions|Indication|Storage|Carving|
+|--------------------|---------------|----------------------|--------------------|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
+
+STORAGE UNIT
+
+|Interactions|Indication|Placing|Carving|
+|--------------------|---------------|----------------------|--------------------|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
+
+CARVING UNIT
+
+|Interactions|Indication|Placing|Storage|
+|--------------------|---------------|----------------------|--------------------|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
