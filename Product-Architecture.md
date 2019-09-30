@@ -71,33 +71,33 @@
 |Interactions|Placing|Storage|Carving|
 |--------------------|---------------|----------------------|--------------------|
 |Energy Interaction|no|no|no|
-|Data Interaction|no|no||
-|Material Interaction||||
-|Spatial Interaction||||
+|Data Interaction|yes|no|no|
+|Material Interaction|no|no|no|
+|Spatial Interaction|no|no|no|
 
 ### PLACING UNIT
 
 |Interactions|Indication|Storage|Carving|
 |--------------------|---------------|----------------------|--------------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|no|no|no|
+|Data Interaction|yes|yes|yes|
+|Material Interaction|no|no|no|
+|Spatial Interaction|no|no|no|
 
 ### STORAGE UNIT
 
 |Interactions|Indication|Placing|Carving|
 |--------------------|---------------|----------------------|--------------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|no|no|no|
+|Data Interaction|no|yes|no|
+|Material Interaction|no|no|yes|
+|Spatial Interaction|no|no|yes|
 
 ### CARVING UNIT
 
 |Interactions|Indication|Placing|Storage|
 |--------------------|---------------|----------------------|--------------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|yes|yes|yes|
+|Data Interaction|no|yes|no|
+|Material Interaction|no|yes|yes|
+|Spatial Interaction|no|no|yes|
