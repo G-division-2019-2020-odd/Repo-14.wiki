@@ -64,7 +64,7 @@
 
 ## 7. System interaction details
 
-INDICATION UNIT
+### INDICATION UNIT
 
 |Interactions|Placing|Storage|Carving|
 |--------------------|---------------|----------------------|--------------------|
@@ -73,7 +73,7 @@ INDICATION UNIT
 |Material Interaction||||
 |Spatial Interaction||||
 
-PLACING UNIT
+### PLACING UNIT
 
 |Interactions|Indication|Storage|Carving|
 |--------------------|---------------|----------------------|--------------------|
@@ -82,7 +82,7 @@ PLACING UNIT
 |Material Interaction||||
 |Spatial Interaction||||
 
-STORAGE UNIT
+### STORAGE UNIT
 
 |Interactions|Indication|Placing|Carving|
 |--------------------|---------------|----------------------|--------------------|
@@ -91,7 +91,7 @@ STORAGE UNIT
 |Material Interaction||||
 |Spatial Interaction||||
 
-CARVING UNIT
+### CARVING UNIT
 
 |Interactions|Indication|Placing|Storage|
 |--------------------|---------------|----------------------|--------------------|
