@@ -22,6 +22,10 @@
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Indicaiion%20unit%20Circuit.PNG)
 
+### 3. Detection Unit
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Detection%20Unit%20Circuit.PNG)
+
 ## Flowcharts:
 
 ### 1. Carving Unit
