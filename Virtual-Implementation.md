@@ -31,3 +31,11 @@
 ### 2. Indication Unit
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Indication%20unit%20flowchart.PNG)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/carving%20bill.PNG)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Indication%20bill.PNG)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Detection%20bill.PNG)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Storage%20bill.PNG)
