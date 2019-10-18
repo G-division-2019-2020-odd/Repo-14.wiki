@@ -21,3 +21,14 @@
 ### 2. Indication Unit
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Indicaiion%20unit%20Circuit.PNG)
+
+## Flowcharts:
+
+### 1. Carving Unit
+
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Carving%20Unit%20Flowchart.PNG)
+
+### 2. Indication Unit
+
+https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/Indication%20unit%20flowchart.PNG
+
