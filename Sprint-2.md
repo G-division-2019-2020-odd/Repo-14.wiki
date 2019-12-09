@@ -12,50 +12,6 @@
 
 ## Program:
 
-int i=1;
-void setup()
-{
- pinMode(8,OUTPUT);
- pinMode(9,OUTPUT);
- pinMode(7,OUTPUT);
- pinMode(6,OUTPUT); 
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/program1.PNG)
 
-}
-
-void loop()
-{
-  if(i==1)
-  {
-  digitalWrite(8,LOW);
-  digitalWrite(9,HIGH);
-  digitalWrite(7,LOW);
-  digitalWrite(6,LOW);
-  delay(3500);
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  digitalWrite(7,LOW);
-  digitalWrite(6,LOW);
-  delay(3000);
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  digitalWrite(7,HIGH);
-  digitalWrite(6,LOW);
-  delay(2500);
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  digitalWrite(7,LOW);
-  digitalWrite(6,LOW);
-  delay(3000);
-  digitalWrite(8,HIGH);
-  digitalWrite(9,LOW);
-  digitalWrite(7,LOW);
-  digitalWrite(6,LOW);
-  delay(7000);
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  digitalWrite(7,LOW);
-  digitalWrite(6,LOW);  
-  i++;
-  }
-
-}
+![](https://github.com/G-division-2019-2020-odd/Repo-14/blob/master/program2.PNG)
